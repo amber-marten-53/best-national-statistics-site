@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="An independent, explorable statistical atlas of China. Ten years of national indicators and profiles of 31 provincial regions, with sources and definitions.">
+  <title>Fieldnote / China — a statistical atlas</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="charts.js" defer></script>
+  <script src="views.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#overview" aria-label="Fieldnote China, overview">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M0 0h14v14H0zM18 0h14v14H18zM0 18h14v14H0zM18 18h6v14h-6zM26 18h6v6h-6z"/></svg>
+      <span>fieldnote<span class="brand-divider">/</span><strong>China</strong><small>A STATISTICAL ATLAS</small></span>
+    </a>
+    <div class="masthead-note"><span class="status-dot"></span> An independent view of the numbers <span class="edition">2024 EDITION</span></div>
+  </header>
+  <nav class="navigation" aria-label="Main sections">
+    <a href="#overview" data-route="overview"><span>01</span> Overview</a>
+    <a href="#population" data-route="population"><span>02</span> Population</a>
+    <a href="#economy" data-route="economy"><span>03</span> Economy</a>
+    <a href="#living" data-route="living"><span>04</span> Living standards</a>
+    <a href="#regions" data-route="regions"><span>05</span> Regions</a>
+    <a href="#methodology" data-route="methodology"><span>06</span> Methodology & sources</a>
+  </nav>
+  <main id="main" tabindex="-1">
+    <div id="page-heading"></div>
+    <div class="year-toolbar" id="year-toolbar">
+      <div class="year-description"><span class="mini-label">TIME EXPLORER</span><span>Move through a decade of data</span></div>
+      <div class="year-control"><label for="year">2015</label><input id="year" type="range" min="2015" max="2024" value="2024" step="1" aria-label="Statistical year"><output id="year-output" for="year">2024</output></div>
+      <button class="text-button" id="latest-year" type="button">Latest year <span aria-hidden="true">↗</span></button>
+    </div>
+    <div id="page-content"></div>
+    <noscript><div class="panel">Enable JavaScript to explore the bundled statistics and charts. All data is included with this site.</div></noscript>
+  </main>
+  <footer class="footer"><span><strong>fieldnote / China</strong> <span class="footer-divider">—</span> A little context for a big picture.</span><a href="#methodology">Sources, scope & definitions <span aria-hidden="true">↗</span></a></footer>
+  <div id="announcement" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
